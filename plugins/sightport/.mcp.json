@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sightport": {
+      "command": "npx",
+      "args": ["-y", "@sightport/cli@latest", "mcp"]
+    }
+  }
+}

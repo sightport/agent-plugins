@@ -1,0 +1,19 @@
+{
+  "name": "sightport",
+  "version": "0.1.0",
+  "description": "See which instruction files (CLAUDE.md, AGENTS.md, rules, skills, imports) each coding agent loads, and why a rule never reached one. Adds the Sightport MCP server and /sightport:why.",
+  "author": {
+    "name": "Sightport",
+    "url": "https://sightport.dev"
+  },
+  "homepage": "https://sightport.dev/docs",
+  "keywords": [
+    "claude-md",
+    "agents-md",
+    "instructions",
+    "lint",
+    "mcp"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/sightport/agent-plugins"
+}

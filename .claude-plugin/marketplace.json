@@ -1,0 +1,12 @@
+{
+  "name": "sightport",
+  "description": "Sightport plugins for coding agents: see which instruction files each agent loads, and why a rule never reached one.",
+  "owner": { "name": "Sightport", "url": "https://sightport.dev" },
+  "plugins": [
+    {
+      "name": "sightport",
+      "source": "./plugins/sightport",
+      "description": "The Sightport MCP server (context, why, session) and a /sightport:why skill for Claude Code."
+    }
+  ]
+}
